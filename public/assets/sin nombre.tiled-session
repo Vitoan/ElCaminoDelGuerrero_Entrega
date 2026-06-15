@@ -1,0 +1,102 @@
+{
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "Todos los archivos (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "Floor Tiles1.tsx": {
+            "scaleInEditor": 1
+        },
+        "Mapa1.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1008.3333333333333,
+                "y": 90.66666666666669
+            }
+        },
+        "Mapa1.tmx#Decor": {
+            "scaleInDock": 1
+        },
+        "Mapa1.tmx#Tall Grass": {
+            "scaleInDock": 1
+        },
+        "Mapa1.tmx#cloud5": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Mapa2.tmx": {
+            "scale": 1,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 587.5,
+                "y": 239
+            }
+        },
+        "Mapa2.tmx#Birch2": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#Decor": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#Other Tiles2": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#Torch": {
+            "scaleInDock": 1
+        },
+        "Mapa2.tmx#Tree3": {
+            "scaleInDock": 1
+        },
+        "Mapa3.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 585.5,
+                "y": 253
+            }
+        },
+        "Mapa3.tmx#Angel Statue": {
+            "scaleInDock": 1
+        },
+        "Mapa3.tmx#Decor": {
+            "scaleInDock": 1
+        },
+        "Mapa3.tmx#Tree4": {
+            "scaleInDock": 1
+        },
+        "Nubes.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Other Tiles1.tsx": {
+            "dynamicWrapping": false,
+            "scaleInEditor": 1
+        },
+        "Tall Grass.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/vitoan/Pictures/Mapas/GandalfHardcore FREE Platformer Assets",
+    "map.fixedSize": false,
+    "map.height": 15,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 45,
+    "openFiles": [
+    ],
+    "project": "sin nombre.tiled-project",
+    "recentFiles": [
+        "Floor Tiles1.tsx",
+        "Tall Grass.tsx",
+        "Other Tiles1.tsx",
+        "Nubes.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.type": 0
+}

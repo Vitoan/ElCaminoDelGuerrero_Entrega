@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #000000;
+}
+
+#app {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- OVERLAY MEDIEVAL PIXEL ART --- */
+.medieval-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    font-family: 'Press Start 2P', monospace;
+}
+
+.medieval-box {
+    position: relative;
+    width: 480px;
+    padding: 35px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #2c1a0e, #140b06);
+    /* Borde pixel-art retro (madera y piedra oscura) */
+    box-shadow: 
+        0 0 0 4px #000000, 
+        0 0 0 8px #9a7238, 
+        0 0 0 12px #3c2616, 
+        0 0 0 16px #000000,
+        0 20px 30px rgba(0, 0, 0, 0.8);
+    image-rendering: pixelated;
+    border-radius: 4px;
+}
+
+.medieval-title {
+    font-family: 'MedievalSharp', serif;
+    font-size: 34px;
+    font-weight: bold;
+    color: #ffcc00;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 0px #000000, 0 0 12px rgba(255, 204, 0, 0.6);
+    letter-spacing: 2px;
+}
+
+.medieval-subtitle {
+    font-size: 10px;
+    color: #ffd700;
+    margin-bottom: 30px;
+    line-height: 1.5;
+    text-shadow: 1px 1px 0px #000000;
+}
+
+.medieval-form-group {
+    margin-bottom: 25px;
+}
+
+.medieval-label {
+    display: block;
+    font-size: 8px;
+    color: #aaaaaa;
+    margin-bottom: 12px;
+    text-align: left;
+    text-shadow: 1px 1px 0px #000000;
+}
+
+.medieval-input {
+    width: 90%;
+    padding: 12px 15px;
+    background-color: #0b0705;
+    border: none;
+    box-shadow: 
+        0 0 0 2px #000000, 
+        0 0 0 4px #9a7238;
+    color: #ffd700;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 12px;
+    text-align: center;
+    outline: none;
+    transition: box-shadow 0.2s ease;
+}
+
+.medieval-input:focus {
+    box-shadow: 
+        0 0 0 2px #000000, 
+        0 0 0 4px #ffcc00;
+}
+
+.medieval-button {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: linear-gradient(to bottom, #d4af37, #aa7c11);
+    color: #000000;
+    border: none;
+    box-shadow: 
+        0 0 0 3px #000000, 
+        inset 0 3px 0 rgba(255,255,255,0.4),
+        inset 0 -3px 0 rgba(0,0,0,0.3);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    image-rendering: pixelated;
+    transition: transform 0.1s ease, filter 0.1s ease;
+}
+
+.medieval-button:hover {
+    filter: brightness(1.2);
+}
+
+.medieval-button:active {
+    transform: translateY(2px);
+    box-shadow: 
+        0 0 0 3px #000000, 
+        inset 0 1px 0 rgba(255,255,255,0.4),
+        inset 0 -1px 0 rgba(0,0,0,0.3);
+}
+
+.medieval-error {
+    color: #ff4444;
+    font-size: 8px;
+    margin-top: 12px;
+    height: 12px;
+    text-shadow: 1px 1px 0px #000000;
+    visibility: hidden;
+}
+
+.medieval-error.show {
+    visibility: visible;
+}
+
